@@ -1,0 +1,69 @@
+.hero {
+  padding: 120px 40px;
+  background: #F8FAFC;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.left h1 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.left span {
+  color: #2ED47A;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.primary {
+  background: #2ED47A;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  color: white;
+}
+
+.ghost {
+  margin-left: 10px;
+  border: 1px solid #ccc;
+  padding: 12px 25px;
+  border-radius: 25px;
+}
+
+.chat {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.bubble {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.user {
+  background: #0B1F3A;
+  color: white;
+}
+
+.bot {
+  background: #E6F9F0;
+}
+
+@media(max-width:768px){
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .left h1 {
+    font-size: 32px;
+  }
+}
