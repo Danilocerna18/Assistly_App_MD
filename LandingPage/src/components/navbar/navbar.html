@@ -1,0 +1,23 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+  <div class="container">
+
+    <div class="logo">assistly</div>
+
+    <ul class="menu" [class.active]="mobileOpen">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#problema">Problema</a></li>
+      <li><a href="#value">Valor</a></li>
+      <li><a href="#cta">Empezar</a></li>
+    </ul>
+
+    <div class="actions">
+      <button class="login">Login</button>
+      <button class="cta">Ser shopper</button>
+    </div>
+
+    <div class="hamburger" (click)="toggleMenu()">
+      ☰
+    </div>
+
+  </div>
+</nav>
